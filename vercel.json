@@ -2,6 +2,19 @@
   "version": 2,
   "cleanUrls": false,
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "gujarat-inframap\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://guj-map.saumya.space/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
