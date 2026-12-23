@@ -1,28 +1,30 @@
 # Gujarat InfraMap 🗺️⚡
 
-> **Production Digital Infrastructure Twin & GIS Spatial Planning Observatory for Gujarat, India.**
+> A public map for exploring Gujarat's places, infrastructure, and stories.
 
-![Gujarat InfraMap Social Preview](assets/og-preview.png)
+<img width="1885" height="932" alt="Gujarat Pravas Atlas map showing destinations across Gujarat" src="https://github.com/user-attachments/assets/6914a355-11fc-4260-bab7-b44e119144d1" />
+
 
 [![Deployment Status](https://img.shields.io/badge/Deploy-GitHub%20Pages%20|%20Netlify%20|%20Vercel-success.svg)](#deployment--hosting)
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20Enabled-blue.svg)](.github/workflows/deploy.yml)
-[![Lighthouse](https://img.shields.io/badge/Lighthouse-Performance%2090%20%7C%20A11y%20100%20%7C%20Best%20Practices%20100%20%7C%20SEO%20100-brightgreen.svg)](#performance-benchmarks)
-[![Zero Backend](https://img.shields.io/badge/Architecture-100%25%20Client--Side%20GIS-cyan.svg)](#tech-stack)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 
 ---
 
-## 📌 Executive Overview
+## Overview
 
-**Gujarat InfraMap** is a client-side geospatial web application designed for civil and electrical engineers, spatial analysts, urban planners, and researchers. It aggregates scattered multi-modal infrastructure across Gujarat into a single, high-performance, dark-themed GIS spatial observatory.
+Gujarat InfraMap is a browser-based project for exploring Gujarat. The deployed public experience, Gujarat Pravas Atlas, brings together a searchable map of places, destination and food discovery, stories, a Gujarat Passport, and an infrastructure directory. The repository also contains GIS data and an infrastructure observatory described below.
 
-- **Zero-Backend Client GIS:** Powered entirely by Leaflet.js, vanilla JavaScript (ES6+), and client caching. Requires no database servers or proprietary GIS engines.
-- **Authoritative Data Coverage:** 13 comprehensive geospatial infrastructure & geoenvironmental layers covering 33 districts, 43 national highway corridors (8,940+ km), 31 signature civil structures (18 bridges, 5 flyovers, 2 tunnels, 6 multimodal freight terminals/ICDs), 623 passenger railway stations across 2,264 Western Railway tracks, 49 verified power generation facilities (33.7 GW total capacity including 14 hydropower generating stations aggregating 1,813 MW), 37 GETCO/PGCIL 765kV/400kV/220kV transmission corridors and grid pooling substations, 90 verified water topological assets (30 CWC dams aggregating 23,646 MCM capacity, 8 major river trunks, 8 canal networks, 7 CWC gauge stations, 4 municipal WTPs, 2 bulk lift pumping stations, 6 culturable command footprints, and 8 regional river basins) with graph-based 'Follow the Water' tracing, 41 authoritative geoenvironmental features (7 bedrock lithological formations per GSI Bhukosh, 5 active seismogenic faults per ISR/GSI, 5 soil series per NBSS&LUP with expansive Vertisol swell mechanics, 5 SRTM DEM terrain regimes, 10 CGWB hydrograph monitoring stations, 3 coastal hazard sectors per NCSCM/SAC, and 6 Ramsar / ecological reserves per MoEFCC), 33 CGWB aquifer extraction profiles, 8 major commercial seaports (640+ MMT), 7 commercial airports, 9 mega SEZs / GIDC hubs, Ahmedabad Metro lines, BIS IS 1893 seismic zones, IMD cyclone hazard zones, and 6 wildlife sanctuaries.
-- **Production Performance:** Sub-second cold load time, zero-jank 60 FPS panning, hardware GPU-composited opacity controls, 8 curated intelligence presets, and WCAG 2.1 AA accessibility.
+[Explore the live site](https://guj-map.saumya.space) | [Run locally](#option-4-local-development) | [Data attribution](#license--data-attribution)
 
----
+On the live site, search or select map markers to explore places. Open Infrastructure to browse energy, water, transport and urban categories. The detailed sections below describe the repository's GIS observatory; the public atlas may differ.
 
-## 🚀 Key Features
+Data can change; check original sources and dates before using results for planning or engineering. No LICENSE file is present on main; confirm code and data reuse terms before reuse.
+
+## Contributing
+Found an issue or have an idea? Open an issue with context and steps to reproduce. To propose a change, fork the repository, create a branch, and open a pull request describing the change and how you tested it. Check source attribution and reuse terms when adding data.
+
+## GIS observatory features
 
 | Capability | Description |
 | :--- | :--- |
@@ -190,7 +192,7 @@ digital-twin-of-gujarat/
 ### Option 4: Local Development
 ```bash
 # Clone repository
-git clone https://github.com/saumy/gujarat-inframap.git
+git clone https://github.com/taccoBlade/gujarat-inframap.git
 cd gujarat-inframap
 
 # Run automated deployment verification suite
@@ -229,7 +231,7 @@ Audited on Google Chrome Lighthouse v12 (Desktop & Mobile):
 
 ## 📅 12-Week Roadmap Progress
 
-See [PLAN.md](file:///c:/Users/saumy/OneDrive/Desktop/qgis%20work/digital%20tiwn%20of%20gujarat/PLAN.md) for the detailed engineering roadmap.
+See [PLAN.md](PLAN.md) for the detailed engineering roadmap.
 
 - [x] **Week 1:** Project charter, roadmap, Overpass extraction queries, pipeline script
 - [x] **Week 2:** Leaflet base map, custom panes, and 33 Gujarat district boundaries
@@ -248,7 +250,7 @@ See [PLAN.md](file:///c:/Users/saumy/OneDrive/Desktop/qgis%20work/digital%20tiwn
 
 ## 📄 License & Data Attribution
 
-- **Code:** Licensed under the [MIT License](LICENSE).
+- **Code:** No LICENSE file is present on the main branch. Confirm reuse terms with the maintainer.
 - **Map Data:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL).
 - **Satellite Tiles:** © [Esri, Maxar, Earthstar Geographics](https://www.esri.com/).
 - **Government Records:** Gujarat Energy Development Agency (GEDA), GETCO, NHAI, Western Railway (WR).
